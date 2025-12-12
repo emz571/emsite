@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- 
+Emma Janousek
+Portfolio website About Me
+9/5/2025
+-->
+<html lang="en">
+<head>
+	<title>About | Emma's Website</title>
+	<meta charset="utf-8">
+	<meta name="description" content="Some things about me are that I am a college student and I work at a local pizza place.">
+	<link rel="stylesheet" href="css/styles.css">
+	<meta name="viewpoint" content="width=device-width, inital scale=1.0">
+	<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+	<link rel="shortcut icon" href="images/favicon.ico">
+	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+	<link rel="icon" sizes="192x192" href="images/android-chrome-192.png">
+</head>
+
+<body>
+	<!-- Mobile Nav-->
+	<nav class="mobile-nav">
+		<div id="nav-links">
+			<a href="index.html">Home</a>
+			<a href="about.html">About</a>
+			<a href="hobbies.html">Hobbies</a>
+			<a href="skills.html">Skills</a>
+			<a href="goals.html">Goals</a>
+		</div>
+		
+		<a class="nav-icon" onclick="menu()">
+			<div>&#9776;</div>
+		</a>
+	</nav>
+		
+	<header>
+		
+		<div class="tab-desk">
+			
+			<a href="index.html"><img src="images/logo.png" alt="logo"></a>
+		
+		</div>
+		
+		<div class="mobile">
+			
+			<h1>Emma's Website</h1>
+		
+		</div>
+	</header>
+	
+	<nav>
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="about.html">About Me</a></li>
+			<li><a href="hobbies.html">Hobbies</a></li>
+			<li><a href="skills.html">Skills</a></li>
+			<li><a href="goals.html">Goals</a></li>
+		</ul>
+	</nav>
+	
+<!-- Use the main for images? and a more in depth paragraph about why I decided to create a personal website-->
+	<main>
+		<div id="about" class="format">
+			
+			<h3>About Me</h3>
+			
+			<img class="round window-img" src="images/emma-portrait.png" alt="Picture of me">
+			
+			<p>Hi! I'm Emma, I'm currently a full-time college student as well as working at a local pizza place. As you peruse this website you'll learn more about what I like to do, my hobbies, skills and my goals for the future!</p>
+			
+			<h3>Contact</h3>
+			
+			<p>You can contact me via my email: <a class="link" href="mailto:emma.janousek@mainecc.edu">emma.janousek@mainecc.edu</a>. My email is at the bottom of each page you go to, so feel free to reach out if you have any questions for me!
+		
+		</div>
+		
+		<div id="maps">
+			
+			<p>I also go to York County Community College! I'm studying Information Technology and hope to some day go into IT troubleshooting.</p>
+			
+			<iframe class="link" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.3630045973573!2d-70.59340532384142!3d43.3066598711208!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e2a83e1569b925%3A0x495ca36fb5e601fa!2sYork%20County%20Community%20College!5e0!3m2!1sen!2sus!4v1757736502821!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+		</div>
+	
+		<div id="form">
+			<h3>I'd like to hear from you!</h3>
+			<p>If you want to give me any feedback, fill out the form below!</p>
+			<form class="form-grid"><!-- Form starts here -->
+				<fieldset>
+					<legend>Any Feedback?</legend>
+					
+					<label for="bFeedback"><input type="radio" name="bFeedback" id="bFeedback">Nope! You're doing fabulous!</label>
+					
+					<label for="sFeedback"><input type="radio" name="sFeedback" id="sFeedback">Uhh, yeah maybe a little</label>
+					
+					<label for="text">Add any feedback you want to give me here:</label>
+					<textarea name="text" id="text" rows="7" cols="42"></textarea>
+					
+					<input type="submit" id="submit" value="Submit" class="btn">
+		</div>
+					
+	</main>
+	
+	<footer>
+		
+		<div class="copyright">
+			<p>Contact me at <a href="mailto:emma.janousek@mainecc.edu">emma.janousek@mainecc.edu</a></p>
+			<p>Emma's Website 2025</p>
+		</div>
+		
+		<div class="social">
+			<a href="https://www.instagram.com" target="_blank">
+			<img src="images/instagram-logo.png" alt="Instagram logo"></a>
+		</div>
+	
+	</footer>
+	<script src="scripts/script.js"></script>
+</body>
+</html>
